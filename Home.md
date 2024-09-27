@@ -50,3 +50,37 @@ The dashboard offers an FAQ section to address common questions regarding the us
 
 8. **Real-time Updates and Notifications**
 Receive real-time notifications and updates on incidents and other important events within the dashboard, ensuring optimal responsiveness.
+
+
+### Online Support and Assistance
+
+#### 1. Tutorials and Guides
+- **Tutorials:** Step-by-step guides to help users navigate and utilize the dashboard effectively.
+- **User Guides:** Comprehensive documentation covering all features and functionalities of the dashboard.
+- **FAQs:** Frequently asked questions with detailed answers to common queries.
+
+#### 2. Troubleshooting Tips
+- **Common Issues:** Solutions to common problems and issues users may encounter while using the dashboard.
+- **Troubleshooting Guides:** Detailed guides to troubleshoot specific technical issues.
+
+#### 4. Contact Support
+- **Contact Information:** Contact details for reaching out to the support team for further assistance.
+- **Response Time:** Information on expected response times for support inquiries.
+
+## Target Audience
+
+### Primary Users 
+
+The dashboard is designed to meet the needs of the following users:
+
+#### 1. Developer
+Developers utilize the dashboard to:
+- **Analyze** logs and performance data for debugging application.
+- **Collaborate** with the team by sharing reports and insights.
+
+#### 2. End Users
+End users interact with the dashboard to:
+- **Report** incidents related to mapping projects.
+- **Track** the status of reported incidents.
+- **Access** visualizations and reports for data analysis.
+
